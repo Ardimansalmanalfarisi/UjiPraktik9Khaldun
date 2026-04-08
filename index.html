@@ -1,0 +1,213 @@
+<!--Header agar coding dapat berjalan-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <style>nav {
+      font-family: Arial, sans-serif;
+      background-color: #000000; 
+      margin: 0;
+      padding: 0;
+    }</style>
+<title>Toko Online</title>
+
+<!--Link CDN agar dapat terkoneksi ke server css Bootstrap-->
+
+<link
+
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+rel="stylesheet">
+
+<!--style css (tanpa bootstrap)-->
+
+<style>.btn2:hover {
+      background-color: #999999;
+      color: rgb(0, 0, 0);
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .btn2 {
+      background-color: #000000;
+      color: rgb(255, 255, 255);
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    footer {
+      background-color: #000000;
+      color: rgb(0, 0, 0);
+      padding: 10px;
+  
+    }
+</style>
+    
+
+<!--Ini adalah Bagian Codingan Navbar-->
+<nav class="navbar navbar-expand-lg navbar-dark bg-css
+
+">
+<div class="container">
+<a class="navbar-brand" href="#">ARDIMAN FIREARMS</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#produk">Produk</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact Kami</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Lokasi & Hak Cipta</a></li>
+</ul> 
+</div>
+</div>
+</nav>
+
+<div class="alert alert-primary" role="alert">
+ 
+
+<div class="bg-dark p-5 text-white text-center">
+<h1>Selamat Datang Di website ARDIMAN FIREARMS ! </h1>
+<p>Toko Online sederhana Untuk berjualan senjata api khussus anggota</p>
+</div>
+
+<!--Codinng Seluruh bagian placeholder-->
+
+<section id="produk" class="container py-5">
+<h2 class="text-center text-dark">Produk Berkualitas kami:</h2>
+<h2 class="text-center text-danger">(STOK TERBATAS) !</h2>
+<div class="row">
+<div class="col-md-3">
+<div class="card">
+<img src="c:\Users\SAMSUNG\Downloads\HK416N.png" class="card-img-top">
+<div class="card-body text-center">
+<h5>Hecker & Koch HK-416 5.56MM Assault Rifle</h5>
+<p>Rp 134.000.000</p>
+<button type="button" class="btn2 btn-css">Hubungi 📞</button>
+</div>
+</div>
+
+</div>
+<div class="col-md-3">
+<div class="card">
+<img src="c:\Users\SAMSUNG\Downloads\Barrett-M82A1-Independence-Day-2017-IZE-048-white.jpg" class="card-img-top">
+<div class="card-body text-center">
+<h5>Barrett M82A1 12.7mm ANTI-MATERIAL Sniper Rifle</h5>
+<p>Rp 150.000.000</p>
+<button type="button" class="btn2 btn-css">Hubungi 📞</button>
+</div>
+</div>
+</div>
+<div class="col-md-3">
+<div class="card">
+<img src="c:\Users\SAMSUNG\Downloads\USP.png" class="card-img-top">
+<div class="card-body text-center">
+<h5>Hecker & Koch USP .45 Handgun</h5>
+<p>Rp 47.000.000</p>
+<button type="button" class="btn2 btn-css">Hubungi 📞</button>
+</div>
+</div>
+</div>
+<div class="col-md-3">
+<div class="card">
+<img src="c:\Users\SAMSUNG\Downloads\CheyTacIntervention.jpg" class="card-img-top">
+<div class="card-body text-center">
+
+<h5>Cheytac M200 Intervention .408 Sniper Rifle</h5>
+<p>Rp 328.000.000</p>
+<button type="button" class="btn2 btn-css">Hubungi 📞</button>
+</div>
+</div>
+</div>
+</div>
+<!--Script tombol whatsapp-->
+<script>
+const waBtn = document.getElementById("wa-btn");
+    const waNumber = "6281388969830"; // 🔹 Ganti dengan nomor WhatsApp kamu (gunakan format internasional tanpa +)
+
+    waBtn.addEventListener("click", () => {
+      const message = `Halo, saya ingin pesan:
+${cartItems.map((item, i) => `${i+1}. ${item}`).join("\n")}
+Total: Rp ${cartTotal.toLocaleString()}
+
+Terima kasih 🙏`;
+
+      const encodedMsg = encodeURIComponent(message);
+      window.open(`https://wa.me/${waNumber}?text=${encodedMsg}`, "_blank");
+    });
+  </script>-
+
+
+</section>
+<!--Coding Bagian Contanct-->
+<section id="contact" class="bg-dark py-5">
+  <div class="container">
+    <h2 class="text-center mb-4 text-white">Contact</h2>
+     <div class="row justify-content-center">
+        <div class="col-md-6">
+        <form>
+        <div class="mb-3">
+
+    <label class="form-label text-white">Nama</label>
+    <input type="text" class="form-control">
+      </div>
+    <div class="mb-3">
+<label class="form-label text-white">Email</label>
+<input type="email" class="form-control">
+</div>
+<div class="mb-3">
+          <label class="form-label text-white">Pesan</label>
+          <textarea class="form-control"></textarea>
+        </div>
+      <button class="btn2 btn-css">Kirim</button>
+        </form>
+           </div>
+           </div>
+       </div>
+    </section>
+      </form>
+    </div>
+  </div>
+</div>
+</section>
+
+
+<!--Ini untuk Footer-->
+
+
+<footer class="bg-dark text-white text-middle p-3 ">
+<p>Ardiman International Firearms INC</p>
+<p>Segala hak Cipta Dilindungi Undang Undang</p>
+
+<!-- Tombol WhatsApp -->
+
+<a href="https://wa.me/6281388969830?text=Halo,%20saya%20ingin%20pesan" target="_blank">
+
+  <button id="wa-btn">💬 Chat via WhatsApp</button>
+  </a>
+
+
+
+
+  <p4>Jl. W.R. Supratman No. 132 Jakarta Pusat 10110, indonesia</p>
+
+<section id="Lokasi & Hak Cipta" class="container py-5"></section>
+
+</footer>
+
+<!--Link Script CDN agar dapat terkoneksi ke server css Bootstrap-->
+
+<script
+src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.j
+s"></script>
+
+</body>
+</html>
